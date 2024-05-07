@@ -4,7 +4,7 @@ Welcome to the projectDevablos wiki!
 
 I will basically set up Branch Rules, Project Board, Default project and a small space for the proof of concept. I will see if I can make it Jupyter.
 
-## Step 1 Complete:
+## Step 1.1 Complete:
 
 <details>
   <summary>Made a hello world express app. Here is how to call it:</summary>
